@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Steph ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #490b19, #17050a 70%);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #b51e3c;
+    animation: floatUp linear infinite;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+    padding: 35px 25px;
+    border: 1px solid rgba(255, 80, 110, 0.3);
+    background: rgba(30, 5, 12, 0.8);
+    border-radius: 25px;
+    box-shadow: 0 0 60px rgba(180, 20, 50, 0.2);
+    backdrop-filter: blur(15px);
+    animation: appear 1.5s ease;
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.small-title {
+    color: #e58b9c;
+    letter-spacing: 5px;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 12vw, 75px);
+    color: #ff829b;
+    margin: 15px 0;
+    text-shadow: 0 0 25px #a91c3e;
+}
+
+.rose {
+    font-size: 75px;
+    margin: 10px;
+    display: inline-block;
+    animation: roseGlow 3s infinite ease-in-out;
+}
+
+@keyframes roseGlow {
+    50% { transform: scale(1.15); filter: drop-shadow(0 0 15px red); }
+}
+
+.intro {
+    color: #e6b6bf;
+    line-height: 1.8;
+    font-size: 14px;
+    margin: 15px 0 25px;
+}
+
+button {
+    background: linear-gradient(135deg, #a71939, #600b20);
+    border: 1px solid #e85a79;
+    color: white;
+    padding: 13px 27px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(220, 30, 70, 0.2);
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px #c52b50;
+}
+
+.letter {
+    display: none;
+    text-align: left;
+    margin-top: 30px;
+    padding: 23px;
+    background: rgba(100, 10, 30, 0.2);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 100, 130, 0.2);
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #ff829b;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.letter p {
+    color: #f0cbd2;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 12px;
+}
+
+.signature {
+    text-align: right;
+    color: #ff829b !important;
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px !important;
+}
+
+.secret {
+    display: none;
+    margin-top: 20px;
+    color: #ff9aaf;
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    animation: appear 1s ease;
+}
+
+footer {
+    color: #a76b78;
+    font-size: 10px;
+    margin-top: 30px;
+    letter-spacing: 2px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="small-title">A little something for someone special</div>
+
+    <div class="rose">🌹</div>
+
+    <h1>For Steph</h1>
+
+    <p class="intro">
+        Some people make the world a little more beautiful
+        just by being in it.<br>
+        You're one of those people, Franzsika.
+    </p>
+
+    <button onclick="openLetter()">
+        Open your little surprise 💌
+    </button>
+
+    <div class="letter" id="letter">
+
+        <h2>Dear Steph...</h2>
+
+        <p>
+            I don't think you realize how special you actually are.
+            You're not just my girlfriend, you're also my best friend.
+        </p>
+
+        <p>
+            Out of all the people in this world, I'm glad I got to
+            meet you. I'm glad we can laugh together, talk about
+            random things, be silly and just be ourselves.
+        </p>
+
+        <p>
+            I love the little things about you. Your personality,
+            your smile, your laugh, and all those little things
+            that make you YOU.
+        </p>
+
+        <p>
+            I can't promise every day will be perfect, but I can
+            promise that I'll keep appreciating you, choosing you,
+            and reminding you how much you mean to me.
+        </p>
+
+        <p>
+            You're my favorite notification, my favorite person
+            to talk to, and one of my favorite reasons to smile.
+        </p>
+
+        <p class="signature">
+            With love, always ❤️
+        </p>
+
+        <button onclick="showSecret()">
+            One more thing...
+        </button>
+
+        <div class="secret" id="secret">
+            I would choose you in every lifetime. ❤️
+        </div>
+
+    </div>
+
+    <footer>
+        MADE WITH LOVE · JUST FOR STEPH
+    </footer>
+
+</div>
+
+<script>
+function openLetter() {
+    document.getElementById("letter").style.display = "block";
+    document.querySelector("button").style.display = "none";
+}
+
+function showSecret() {
+    document.getElementById("secret").style.display = "block";
+}
+
+// Floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (12 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 7) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 12000);
+}
+
+setInterval(createHeart, 450);
+</script>
+
+</body>
+</html>
